@@ -80,13 +80,15 @@ jobs:
           if [ "${DRY_RUN:-false}" = "true" ]; then
             flags="--dry-run"
           fi
+          # GitHub runs this step under bash -e, so capture the exit code with || or a quiet
+          # month (exit 2) kills the step before the empty check below.
+          code=0
           python3 .github/cut-release.py \
             --changelog CHANGELOG.md \
             --version "$VERSION" \
             --date "$DATE" \
             --notes-out "$RUNNER_TEMP/notes.md" \
-            $flags
-          code=$?
+            $flags || code=$?
           if [ "$code" -eq 2 ]; then
             echo "empty=true" >> "$GITHUB_OUTPUT"
             exit 0
