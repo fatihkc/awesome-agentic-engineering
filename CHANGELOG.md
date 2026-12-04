@@ -6,6 +6,8 @@ starts on 2026-07-26; earlier history is in the git log.
 
 ## Unreleased
 
+## 2026.11 (2026-12-04)
+
 ### Swapped
 - [Redesigning Source Control at Anthropic](https://www.anthropic.com/research/redesigning-source-control) replaces What's the Best Coding Agent? 2026 Edition (`https://www.dolthub.com/blog/2026-08-05-best-coding-agent-2026/`) - A quantified infrastructure overhaul under real agent-driven load (daily monorepo merges rising from 2,500 to over 30,000 in four months, a 200x efficiency gain, Claude writing much of the replacement VCS) is a deeper, more evergreen production case study than a head-to-head tool ranking that its own title dates to a single year. (Case studies and in practice)
 
