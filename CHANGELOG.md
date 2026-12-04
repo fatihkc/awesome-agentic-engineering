@@ -6,6 +6,9 @@ starts on 2026-07-26; earlier history is in the git log.
 
 ## Unreleased
 
+### Fixed
+- [The Every Podcast](https://podcasts.apple.com/us/podcast/ai-i/id1719789201) - Updated title and hosts after the show was renamed from AI & I. (Podcasts)
+
 ## 2026.10 (2026-10-31)
 
 ### Swapped

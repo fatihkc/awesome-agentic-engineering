@@ -61,7 +61,7 @@ A small set of the seminal work underneath agentic coding. Background, not the w
 - [The AI Native Dev](https://tessl.io/podcast/) - AI-native software development: coding agents, spec- and context-driven development, and running the SDLC with agents. Hosted by Guy Podjarny and Simon Maple.
 - [Latent Space](https://www.latent.space/podcast) - Technical interviews for AI engineers with recurring deep dives on coding agents and harnesses (Claude Code, Cursor, Codex, Devin). Hosted by swyx and Alessio Fanelli.
 - [The Pragmatic Engineer Podcast](https://newsletter.pragmaticengineer.com/podcast/archive) - Engineering interviews including Boris Cherny on building Claude Code and Kent Beck on TDD with agents. Hosted by Gergely Orosz.
-- [AI & I](https://podcasts.apple.com/us/podcast/ai-i/id1719789201) - Builders walking through their workflows, including shipping features with Claude Code and other agentic tools. Hosted by Dan Shipper (Every).
+- [The Every Podcast](https://podcasts.apple.com/us/podcast/ai-i/id1719789201) - Builders walking through their workflows, including shipping features with Claude Code and other agentic tools, formerly AI & I. Hosted by Dan Shipper and Natalia Quintero (Every).
 - [Agentic Coding Today](https://podcasts.apple.com/us/podcast/agentic-coding-today/id1878647688) - Short-form show tracking coding agents like Claude Code and Codex: workflows, patterns, and what works versus hype.
 
 ## Blogs and newsletters
