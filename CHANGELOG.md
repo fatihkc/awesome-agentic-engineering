@@ -6,6 +6,9 @@ starts on 2026-07-26; earlier history is in the git log.
 
 ## Unreleased
 
+### Swapped
+- [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust) replaces How Anthropic Runs Large-Scale Code Migrations with Claude Code (`https://claude.com/resources/articles/ai-code-migration`) - A measured in-house production migration (agents drafting the Rust port in about a week, then chasing down mismatches against shadowed live traffic for a roughly 70 percent cut in CPU per request) outweighs a general methodology piece that leans on a third party's migration (Bun) as its main evidence. (Case studies and in practice)
+
 ## 2026.11 (2026-12-04)
 
 ### Swapped
