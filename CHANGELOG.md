@@ -6,6 +6,11 @@ starts on 2026-07-26; earlier history is in the git log.
 
 ## Unreleased
 
+### Fixed
+- [Grok Build](https://cursor.com/) - Updated title and description after Cursor was acquired by SpaceX's xAI unit and rebranded to Grok Build in early December 2026. (Coding agents and tools)
+- [Learn Grok Build](https://docs.grok.com/build/agents-window/learn) - Updated to the new URL and title after Cursor's official tutorials moved under the Grok Build rebrand. (Courses)
+- [Grok Build Community Forum](https://forum.cursor.com/) - Updated title after the official Cursor forum was renamed following the Grok Build rebrand. (Communities)
+
 ## 2026.11 (2026-12-04)
 
 ### Swapped

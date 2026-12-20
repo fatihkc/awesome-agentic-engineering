@@ -35,7 +35,7 @@ A small set of the seminal work underneath agentic coding. Background, not the w
 ## Coding agents and tools
 - [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool that runs in the terminal, IDE, and CI, understands a codebase, and executes edits, tests, and Git workflows.
 - [OpenAI Codex CLI](https://github.com/openai/codex) - Open-source lightweight coding agent that runs locally in the terminal with sandboxed execution. By OpenAI.
-- [Cursor](https://cursor.com/) - AI code editor and agent for building software across desktop, CLI, and mobile. By Anysphere.
+- [Grok Build](https://cursor.com/) - AI code editor and agent for building software across desktop, CLI, and mobile, formerly Cursor, now part of SpaceX's xAI unit.
 - [Aider](https://github.com/Aider-AI/aider) - Open-source terminal pair-programming agent that edits code in a local Git repository using an LLM of choice.
 - [Cline](https://github.com/cline/cline) - Open-source autonomous coding agent available as an IDE extension, CLI, and SDK.
 - [Pi](https://pi.dev) - Minimal, provider-agnostic coding agent harness designed to be extended and adapted to a team's own workflows rather than boxed into one UI, now powering other agents such as OpenClaw. By Mario Zechner and Armin Ronacher (Earendil).
@@ -55,7 +55,7 @@ A small set of the seminal work underneath agentic coding. Background, not the w
 - [Spec-Driven Development with Coding Agents](https://www.deeplearning.ai/courses/spec-driven-development-with-coding-agents) - Writing project constitutions and feature specs to guide agents through a plan, implement, verify workflow. (DeepLearning.AI and JetBrains)
 - [Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action) - Free course on integrating Claude Code into a workflow: tools, context, plan mode, custom commands, hooks, SDK, and MCP. (Anthropic Academy)
 - [Claude Code: Software Engineering with Generative AI Agents](https://www.coursera.org/learn/claude-code) - Orchestrating Claude Code across Git worktrees with CLAUDE.md context, reusable commands, subagents, and QA patterns. By Jules White (Vanderbilt, Coursera).
-- [Learn Cursor](https://cursor.com/learn) - Cursor's official tutorials on AI foundations, coding with the agent, and reviewing and testing agent-generated code.
+- [Learn Grok Build](https://docs.grok.com/build/agents-window/learn) - Official tutorials for Grok Build (formerly Cursor) on AI foundations, coding with the agent, and reviewing and testing agent-generated code.
 
 ## Podcasts
 - [The AI Native Dev](https://tessl.io/podcast/) - AI-native software development: coding agents, spec- and context-driven development, and running the SDLC with agents. Hosted by Guy Podjarny and Simon Maple.
@@ -97,7 +97,7 @@ A small set of the seminal work underneath agentic coding. Background, not the w
 - [How Anthropic Runs Large-Scale Code Migrations with Claude Code](https://claude.com/resources/articles/ai-code-migration) - A rulebook, dependency map, and verification-loop methodology for porting production codebases, including Bun's million-line Zig-to-Rust migration. By Anthropic.
 
 ## Communities
-- [Cursor Community Forum](https://forum.cursor.com/) - Official forum for the Cursor coding agent: agent workflows, model comparisons, and rules configuration.
+- [Grok Build Community Forum](https://forum.cursor.com/) - Official forum for the Grok Build coding agent (formerly Cursor): agent workflows, model comparisons, and rules configuration.
 - [Latent Space Discord](https://www.latent.space/p/community) - AI engineering community with channels for agents, evals, and coding tools, plus a weekly paper club.
 - [Aider Discord](https://discord.com/invite/Y7X7bhMQFV) - Community for the Aider CLI pair-programming agent where users share configurations, model choices, and workflows.
 - [r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/) - Subreddit on Claude and Claude Code: agentic coding workflows, configurations, and results.
