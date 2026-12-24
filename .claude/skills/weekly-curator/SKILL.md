@@ -25,9 +25,9 @@ full section is not an option. When a section is full, you displace, you do not 
 ## Steps
 1. Get the current state before drafting anything:
    - Look for an open pull request from a `curate/*` branch in this repo (never a fork, whatever its branch
-     is called). There is only ever ONE open curator PR. If one exists, check out its branch, merge `main` into it, and do this run's work there. If
-     several exist, use the newest, and name the others in its body for the maintainer to close. If none
-     exists, start `curate/YYYY-MM-DD` from the latest `main`.
+     is called). There is only ever ONE open curator PR. If one exists, check out its branch, merge `main`
+     into it, and do this run's work there. If several exist, use the newest, and name the others in its
+     body for the maintainer to close. If none exists, start `curate/YYYY-MM-DD` from the latest `main`.
    - Resolve `CHANGELOG.md` conflicts by keeping both sides' bullets, merged under the subsection order in
      step 6. After merging `main`, confirm this PR's bullets still sit under `## Unreleased` and not under a
      release that was cut in the meantime; move them back if needed.
