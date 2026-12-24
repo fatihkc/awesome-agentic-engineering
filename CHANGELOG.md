@@ -6,10 +6,13 @@ starts on 2026-07-26; earlier history is in the git log.
 
 ## Unreleased
 
+### Swapped
+- [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust) replaces How Anthropic Runs Large-Scale Code Migrations with Claude Code (`https://claude.com/resources/articles/ai-code-migration`) - A measured in-house production migration (agents drafting the Rust port in about a week, then chasing down mismatches against shadowed live traffic for a roughly 70 percent cut in CPU per request) outweighs a general methodology piece that leans on a third party's migration (Bun) as its main evidence. (Case studies and in practice)
+
 ### Fixed
-- [Grok Build](https://cursor.com/) - Updated title and description after Cursor was acquired by SpaceX's xAI unit and rebranded to Grok Build in early December 2026. (Coding agents and tools)
+- [Grok Build](https://cursor.com/) - Updated title and description after Cursor, acquired by SpaceX in August 2026, was rebranded to Grok Build on November 30, 2026. (Coding agents and tools)
 - [Learn Grok Build](https://docs.grok.com/build/agents-window/learn) - Updated to the new URL and title after Cursor's official tutorials moved under the Grok Build rebrand. (Courses)
-- [Grok Build Community Forum](https://forum.cursor.com/) - Updated title after the official Cursor forum was renamed following the Grok Build rebrand. (Communities)
+- [Grok Community Forum](https://forum.cursor.com/) - Updated title after the official Cursor forum was renamed following the Grok Build rebrand. (Communities)
 
 ## 2026.11 (2026-12-04)
 

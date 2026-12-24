@@ -35,7 +35,7 @@ A small set of the seminal work underneath agentic coding. Background, not the w
 ## Coding agents and tools
 - [Claude Code](https://claude.com/product/claude-code) - Anthropic's agentic coding tool that runs in the terminal, IDE, and CI, understands a codebase, and executes edits, tests, and Git workflows.
 - [OpenAI Codex CLI](https://github.com/openai/codex) - Open-source lightweight coding agent that runs locally in the terminal with sandboxed execution. By OpenAI.
-- [Grok Build](https://cursor.com/) - AI code editor and agent for building software across desktop, CLI, and mobile, formerly Cursor, now part of SpaceX's xAI unit.
+- [Grok Build](https://cursor.com/) - AI code editor and agent for building software across desktop, CLI, and mobile, formerly Cursor, now part of SpaceX.
 - [Aider](https://github.com/Aider-AI/aider) - Open-source terminal pair-programming agent that edits code in a local Git repository using an LLM of choice.
 - [Cline](https://github.com/cline/cline) - Open-source autonomous coding agent available as an IDE extension, CLI, and SDK.
 - [Pi](https://pi.dev) - Minimal, provider-agnostic coding agent harness designed to be extended and adapted to a team's own workflows rather than boxed into one UI, now powering other agents such as OpenClaw. By Mario Zechner and Armin Ronacher (Earendil).
@@ -94,10 +94,10 @@ A small set of the seminal work underneath agentic coding. Background, not the w
 - [Razorpay Engineers Built Slash. Slash Builds the Rest.](https://razorpay.com/blog/razorpay-engineers-built-slash-slash-builds-the-rest/) - An internal coding agent that opens, reviews, and merges thousands of pull requests a month, with specialized sub-agents checking every change before a human does. By Razorpay Engineering.
 - [Harness Engineering: Leveraging Codex in an Agent-First World](https://openai.com/index/harness-engineering/) - A three-person team's five-month, roughly one-million-line, 1,500-pull-request internal product built entirely by Codex, with humans designing the harness instead of writing code. By Ryan Lopopolo (OpenAI).
 - [Redesigning Source Control at Anthropic](https://www.anthropic.com/research/redesigning-source-control) - How a seven-person team replaced git with Scion, a centralized, content-addressed version control system built for agents and CI rather than offline developers, as daily monorepo merges grew from 2,500 to over 30,000 in four months. By Anthropic.
-- [How Anthropic Runs Large-Scale Code Migrations with Claude Code](https://claude.com/resources/articles/ai-code-migration) - A rulebook, dependency map, and verification-loop methodology for porting production codebases, including Bun's million-line Zig-to-Rust migration. By Anthropic.
+- [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust) - Agents drafted the Rust port of the production Messages API in about a week, then chased down behavioral mismatches against shadowed live traffic, cutting CPU per request by roughly 70 percent. By Anthropic.
 
 ## Communities
-- [Grok Build Community Forum](https://forum.cursor.com/) - Official forum for the Grok Build coding agent (formerly Cursor): agent workflows, model comparisons, and rules configuration.
+- [Grok Community Forum](https://forum.cursor.com/) - Official forum for the Grok Build coding agent (formerly Cursor): agent workflows, model comparisons, and rules configuration.
 - [Latent Space Discord](https://www.latent.space/p/community) - AI engineering community with channels for agents, evals, and coding tools, plus a weekly paper club.
 - [Aider Discord](https://discord.com/invite/Y7X7bhMQFV) - Community for the Aider CLI pair-programming agent where users share configurations, model choices, and workflows.
 - [r/ClaudeAI](https://www.reddit.com/r/ClaudeAI/) - Subreddit on Claude and Claude Code: agentic coding workflows, configurations, and results.
