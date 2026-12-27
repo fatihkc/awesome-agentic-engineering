@@ -41,6 +41,7 @@ A small set of the seminal work underneath agentic coding. Background, not the w
 - [Pi](https://pi.dev) - Minimal, provider-agnostic coding agent harness designed to be extended and adapted to a team's own workflows rather than boxed into one UI, now powering other agents such as OpenClaw. By Mario Zechner and Armin Ronacher (Earendil).
 - [OpenHands](https://github.com/OpenHands/OpenHands) - Open-source, self-hostable platform for running coding agents and automations.
 - [Model Context Protocol](https://modelcontextprotocol.io/) - Open standard for connecting coding agents to external tools, data, and workflows. By Anthropic.
+- [Alook](https://alook.ai/multiplayer-ai) - Open-source (Apache-2.0) multiplayer team chat where engineers bring local Claude Code, Codex, and OpenCode agents into shared rooms ([GitHub](https://github.com/alookai/alook)).
 
 ## Books
 - [AI-Assisted Programming](https://www.amazon.com/AI-Assisted-Programming-Planning-Testing-Deployment/dp/1098164563) - Using AI dev tools across the lifecycle: requirements, planning, design, coding, debugging, testing, deployment. By Tom Taulli (O'Reilly).
