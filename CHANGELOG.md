@@ -6,6 +6,8 @@ starts on 2026-07-26; earlier history is in the git log.
 
 ## Unreleased
 
+## 2026.12 (2026-12-31)
+
 ### Swapped
 - [Migrating our Messages API to Rust](https://www.anthropic.com/research/migrating-api-to-rust) replaces How Anthropic Runs Large-Scale Code Migrations with Claude Code (`https://claude.com/resources/articles/ai-code-migration`) - A measured in-house production migration (agents drafting the Rust port in about a week, then chasing down mismatches against shadowed live traffic for a roughly 70 percent cut in CPU per request) outweighs a general methodology piece that leans on a third party's migration (Bun) as its main evidence. (Case studies and in practice)
 - [AWS Emulator and the Engineer's Job When Agents Write the Code](https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html) replaces Razorpay Engineers Built Slash. Slash Builds the Rest. (`https://razorpay.com/blog/razorpay-engineers-built-slash-slash-builds-the-rest/`) - The AWS post shows real verification rigor (agent-written fidelity tests against live AWS, a merge gate with adversarial security-review agents, and a separate replication-engine rebuild that took about two hours once a spec and test environment existed, against about four months for the original build) and ships the emulator as open-source CC0 code; the Razorpay post gives only throughput and adoption metrics from its own platform, written by the team's own SVP, with no defect, rollback, or quality comparison to show agent-merged code holds up as well as human-written code. (Case studies and in practice)
